@@ -13,10 +13,11 @@
 
         <div class="controls">
             <button id="start-btn">Start Listening</button>
-            <button id="stop-btn">Stop Listening</button>
+            <button id="stop-btn" disabled>Stop Listening</button>
         </div>
 
-        <textarea id="text-area" placeholder="Speak and text will appear here..."></textarea>
+        <p id="speech-status" role="status"></p>
+        <textarea id="text-area" aria-label="Note" placeholder="Speak and text will appear here..."></textarea>
 
         <button id="save-btn">Save Note</button>
 
